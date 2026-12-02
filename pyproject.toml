@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gapt-scalms"
+version = "1.0.0"
+description = "Analysis code for 'Size and composition dependent structure of alloy nano-catalysts'"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"  # scipy 1.10.1 has no wheels for 3.12+
+authors = [{ name = "Lorenzo Russotto" }]
+# Versions used to produce the figures in the paper.
+dependencies = [
+    "ovito==3.14.1",
+    "numpy==1.26.4",
+    "scipy==1.10.1",
+    "pandas==2.2.3",
+    "matplotlib==3.9.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "trajectories: needs the MD trajectories (skipped when trajectory_root is not configured)",
+]

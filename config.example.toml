@@ -1,0 +1,14 @@
+# Copy to config.toml. Only the scripts in scripts/compute/ need
+# this; the figure scripts read the CSVs in data/.
+
+[paths]
+# The MD trajectories are available from the authors on request, laid out as:
+#
+#   {set}-{size}atoms/{composition}/...   129-, 303-, 597- and 1936-atom NPs
+#   kinetics/...                          slower quenches (Fig. 3c)
+#   heating-from-50K/...                  heating runs from 50 K (Fig. 4)
+#   bulk-300K/...                         bulk reference cells (Fig. 3f)
+trajectory_root = "/path/to/md-trajectories"
+
+# Optional: where the compute scripts write CSVs (default: data/).
+# data_dir = "/path/to/output"
