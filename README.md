@@ -91,6 +91,20 @@ Code: MIT (see [LICENSE](LICENSE)). Data in `data/`: CC BY 4.0 (see
 
 ## References
 
+```bibtex
+@article{russotto2026,
+  author        = {Russotto, Lorenzo and Owen, Cameron J. and Zichi, Laura and Rossi, Kevin and Johansson, Anders and Kozinsky, Boris},
+  title         = {Size and composition dependent structure of alloy nano-catalysts},
+  journal       = {arXiv preprint arXiv:2612.04710},
+  year          = {2026},
+  eprint        = {2612.04710},
+  archivePrefix = {arXiv},
+  primaryClass  = {cond-mat.mtrl-sci},
+  doi           = {10.48550/arXiv.2612.04710},
+  url           = {https://arxiv.org}
+}
+```
+
 If you use this code, please also cite OVITO, which performs the trajectory analysis:
 
 - A. Stukowski, *Visualization and analysis of atomistic simulation data with
