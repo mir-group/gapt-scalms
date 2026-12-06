@@ -90,6 +90,10 @@ Code: MIT (see [LICENSE](LICENSE)). Data in `data/`: CC BY 4.0 (see
 [data/LICENSE](data/LICENSE)).
 
 ## References
+If you use or make references to data or code contained in this repo, please cite:
+
+- L. Russotto, C.J. Owen, L. Zichi, K. Rossi, A. Johansson, B. Kozinsky, *Size and composition dependent structure of alloy nano-catalysts*. 
+https://doi.org/10.48550/arXiv.2612.04710
 
 ```bibtex
 @article{russotto2026,
